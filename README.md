@@ -4,7 +4,7 @@
 
 [![Claude Code Hackathon](https://img.shields.io/badge/Claude%20Code%20Hackathon-La%20Nave%20%C2%B7%20Madrid%202026-3DDC97?style=for-the-badge&labelColor=0B1220)](#equipo)
 [![Python](https://img.shields.io/badge/Python-3.11%2B%20sin%20dependencias-3DDC97?style=for-the-badge&logo=python&logoColor=white&labelColor=0B1220)](bankrec)
-[![Holdout](https://img.shields.io/badge/holdout-82%2C33-3DDC97?style=for-the-badge&labelColor=0B1220)](docs/TRASPASO.md)
+[![Nota final](https://img.shields.io/badge/nota%20final-93%2F100-3DDC97?style=for-the-badge&labelColor=0B1220)](#resultados-medidos)
 [![License MIT](https://img.shields.io/badge/licencia-MIT-3DDC97?style=for-the-badge&labelColor=0B1220)](LICENSE)
 
 </div>
@@ -46,8 +46,9 @@ Puntuación oficial del reto: `100 × (0,5 · F1 + 0,3 · acierto + 0,2 · macro
 | Holdout de TRAIN (ene-jun 2025), primera versión | 71,74 |
 | Holdout tras la última ronda de mejoras (7-nov, 08:40) | **82,33** |
 | Envío LIVE | 590.949 filas sobre 203.083 movimientos, validado en local |
+| **Envío FINAL puntuado por la organización** | **93** |
 
-Detalle y lo que todavía falla, en [`docs/TRASPASO.md`](docs/TRASPASO.md).
+La nota final la da el evaluador oficial sobre el envío único del día. Detalle de las mediciones previas y de lo que todavía fallaba, en [`docs/TRASPASO.md`](docs/TRASPASO.md).
 
 ## Cómo se trabajó
 
